@@ -58,3 +58,4 @@ make install DESTDIR=%{buildroot} PREFIX=%{_prefix}
 * Sat Feb 21 2026 Ravachol - 3.7.3-1
 * Sun Oct 05 2025 Jules - 3.5.0-1
 - Initial RPM release.
+* Sat Feb 21 2026 Ravachol - 3.7.3-1
