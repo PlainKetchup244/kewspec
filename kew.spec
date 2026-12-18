@@ -2,7 +2,7 @@
 %define _hardened_build 1
 
 Name:           kew
-Version:        4.4.3
+Version:        4.4.5
 Release:        1
 Summary:        Terminal music player
 
@@ -51,6 +51,8 @@ make install DESTDIR=%{buildroot} PREFIX=%{_prefix}
 %{_mandir}/man5/kewstaterc.5.gz
 
 %changelog
+* Thu Dec 17 2026 PlainKetchup244 - 4.4.5-1
+- Update to v4.4.5
 * Mon Nov 23 2026 PlainKetchup244 - 4.4.3-1
 - Update to v4.4.3
 * Fri Nov 06 2026 PlainKetchup244 - 4.4.2-1
@@ -58,4 +60,3 @@ make install DESTDIR=%{buildroot} PREFIX=%{_prefix}
 * Sat Feb 21 2026 Ravachol - 3.7.3-1
 * Sun Oct 05 2025 Jules - 3.5.0-1
 - Initial RPM release.
-* Sat Feb 21 2026 Ravachol - 3.7.3-1
